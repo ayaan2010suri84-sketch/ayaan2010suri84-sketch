@@ -31,7 +31,7 @@ I’m a Grade 11 student at Shiv Nadar School, Noida, and I lead hardware on Tea
 ### 2025
 
 - **2nd at India Nationals.** RoboCupJunior Rescue Line · System Override.
-- **1st in U19 Rescue Line and the Influencer Award.** RoboCup Singapore Open · System Override. [Rescue Line results](https://2025.robocupsg.org/wp-content/2025/Results/2A.%20RoboCup_SG_Open_2025_Award_Junior_Rescue.pdf#page=2) · [Influencer Award results](https://2025.robocupsg.org/wp-content/2025/Results/8A.%20RoboCup_SG_Open_2025_Award_Influencer.pdf)
+- **1st among international U19 Rescue Line teams and the Influencer Award.** RoboCup Singapore Open · System Override. [Rescue Line results](https://2025.robocupsg.org/wp-content/2025/Results/2A.%20RoboCup_SG_Open_2025_Award_Junior_Rescue.pdf#page=2) · [Influencer Award results](https://2025.robocupsg.org/wp-content/2025/Results/8A.%20RoboCup_SG_Open_2025_Award_Influencer.pdf)
 - **Best Team Description Paper.** RoboCup Asia-Pacific, Abu Dhabi · Secondary Rescue Line · System Override. [Official results](https://2025.robocupap.org/wp-content/2025/Results/3.%20RCAP2025_Award_Junior_Rescue.pdf#page=2)
 
 ### 2026
