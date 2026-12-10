@@ -2,7 +2,7 @@
 
 I’m a Grade 11 student at Shiv Nadar School, Noida, and I lead Team System Override. I started with LEGO Mindstorms EV3 in Grade 6, and then did my first robotics competition- WRO- where I qualified for WRO Nationals in Grade 7, and then started my RoboCupJunior Rescue Line journey with QuadreX.
 
-[View my portfolio](https://ayaan2010suri84-sketch.github.io/)
+[View my portfolio](https://armadillo-dyyk7x.my.canva.site/ayaan-suri-robotics-portfolio-editable-website)
 
 ## Projects
 
