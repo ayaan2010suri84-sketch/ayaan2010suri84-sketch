@@ -1,8 +1,8 @@
 # Ayaan Suri
 
-I’m a Grade 11 student at Shiv Nadar School, Noida, and I lead hardware on Team System Override. I started with LEGO Mindstorms EV3 in Grade 6, qualified for WRO Nationals in Grade 7, and first competed in RoboCupJunior Rescue Line with QuadreX.
+I’m a Grade 11 student at Shiv Nadar School, Noida, and I lead Team System Override. I started with LEGO Mindstorms EV3 in Grade 6, and then did my first robotics competition- WRO- where I qualified for WRO Nationals in Grade 7, and then started my RoboCupJunior Rescue Line journey with QuadreX.
 
-[View my portfolio](https://ayaan2010suri84-sketch.github.io/) · [Team papers and results](https://ayaan2010suri84-sketch.github.io/documents/)
+[View my portfolio](https://ayaan2010suri84-sketch.github.io/)
 
 ## Projects
 
@@ -39,5 +39,6 @@ I’m a Grade 11 student at Shiv Nadar School, Noida, and I lead hardware on Tea
 - **1st at India Nationals.** RoboCupJunior Rescue Line · System Override qualified for the world championship in January.
 - **1st in the SuperTeam Challenge.** RoboCup in Incheon · System Override and Croatia’s NLO Rescue CRO Team. We placed 15th in the separate Rescue Line ranking. [SuperTeam results](https://rescue.rcj.cloud/events/2026/RoboCup2026/award) · [Rescue Line scores](https://rescue.rcj.cloud/events/2026/Scores/RCJ2026_Final-Ranking_Line.pdf)
 - **1st at the North Zone Regionals.** RoboCupJunior India · Rescue Line · System Override.
+
 
 I’m grateful to the mentors, teachers and alumni who helped us learn and test our robots.
